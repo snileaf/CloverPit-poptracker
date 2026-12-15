@@ -1,6 +1,14 @@
 {
     "versions": [
         {
+            "package_version": "1.2.1",
+            "download_url": "https://github.com/snileaf/CloverPit-poptracker/releases/download/v1.2.1/CloverPit-PopTracker.v1.2.1.zip",
+            "sha256": "f144b71c0b322f9c562fe7548db7e0bafbb4ca99baabe0d7ae78f9b6593a218a",
+            "changelog": [
+                "Fixed some sizing issues on some of the call checks."
+            ]
+        },
+        {
             "package_version": "1.2.0",
             "download_url": "https://github.com/snileaf/CloverPit-poptracker/releases/download/v1.2.0/CloverPit-PopTracker.v1.2.0.zip",
             "sha256": "7c0ee7613fa40981e2d53c367e96d6cb4557514bf51cec378d91beb7e81b7c19",
